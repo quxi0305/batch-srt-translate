@@ -1,0 +1,12 @@
+{
+  "source_language": "Chinese",
+  "target_languages": ["English", "Japanese", "Indonesian"],
+  "input_folder": "C:/path/to/source-srt-folder",
+  "output_folder": "C:/path/to/source-srt-folder/output",
+  "style": {
+    "preserve_subtitle_count": true,
+    "preserve_timing": true,
+    "natural_dialogue": true,
+    "concise_for_screen": true
+  }
+}

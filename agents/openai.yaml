@@ -1,0 +1,4 @@
+interface:
+  display_name: "Batch SRT Translate"
+  short_description: "Batch translate drama SRT subtitle folders."
+  default_prompt: "Use $batch-srt-translate to batch translate an SRT folder into multiple target languages."
